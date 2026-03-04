@@ -12,11 +12,11 @@ public class DatosHojaVida {
     private String telefono = "+57 3224084940";
     private String email = "g.campo@unimayor.edu.co";
     private String github = "github.com/estivenyo";
-    private String[] habilidadesTecnicas = {"Java", "Git y GitHub", "Programación", "Estructura de Datos"};
-    private String[] habilidadesBlandas = {"Trabajo en equipo", "Comunicación", "Resolución de problemas"};
-    private String idiomas = "Español - Nativo\nEnglish - Básico (B2)";
-    private String perfil = "Escribe aquí 2-3 oraciones sobre ti, tus intereses y objetivos profesionales.";
-    private String experiencia = "2024-2025\n[Cargo] - [Empresa]\n[Ciudad]";
+    private String[] habilidadesTecnicas = {"Java", "Git y GitHub", "Programación", "base de datos ","android studios", "flutter", "c++"};
+    private String[] habilidadesBlandas = {"Trabajo en equipo", "Comunicación", "Resolución de problemas","´paciencia"};
+    private String idiomas = "Español - Nativo\n";
+    private String perfil = "Me apasiona la tecnología y disfruto aprender nuevas herramientas y tendencias. No suelo hacer planes rígidos, prefiero dejar que las oportunidades fluyan y aprovechar lo que llega. Mi objetivo es seguir creciendo en este campo mientras exploro diferentes caminos que me inspiren";
+    private String experiencia = "2024-2025\n[aprendiz] - [Na]\n[Popayan]";
     private String educacion = "2020-2025\n[Carrera] - [Universidad]\n[Ciudad]";
     private String[] areasInteres = {"Estructura de Datos", "Algoritmos", "Ingeniería de Software"};
     private String proyectos = "• [Nombre del proyecto] - [Breve descripción]";
