@@ -17,9 +17,9 @@ public class DatosHojaVida {
     private String idiomas = "Español - Nativo\n";
     private String perfil = "Me apasiona la tecnología y disfruto aprender nuevas herramientas y tendencias. No suelo hacer planes rígidos, prefiero dejar que las oportunidades fluyan y aprovechar lo que llega. Mi objetivo es seguir creciendo en este campo mientras exploro diferentes caminos que me inspiren";
     private String experiencia = "2024-2025\n[aprendiz] - [Na]\n[Popayan]";
-    private String educacion = "2020-2025\n[Carrera] - [Universidad]\n[Ciudad]";
-    private String[] areasInteres = {"Estructura de Datos", "Algoritmos", "Ingeniería de Software"};
-    private String proyectos = "• [Nombre del proyecto] - [Breve descripción]";
+    private String educacion = "2020-2025\n[ingeniera informatica] - [Colegio mayor del cauca]\n[Popayan]";
+    private String[] areasInteres = {"Estructura de Datos", "Algoritmos", "Ingeniería de bases de datos"};
+    private String proyectos = "• [hoja de vida] - [proyecto de educativo]";
     // =================================================
 
     public String getNombre() { return nombre; }
